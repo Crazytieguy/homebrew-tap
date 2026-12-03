@@ -1,25 +1,25 @@
 class Precis < Formula
   desc "A CLI tool that extracts a token-efficient summary of a path"
   homepage "https://github.com/Crazytieguy/precis"
-  version "0.2.4"
+  version "0.2.5"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/Crazytieguy/precis/releases/download/v0.2.4/precis-aarch64-apple-darwin.tar.xz"
-      sha256 "6ee7999b181e94e37946b300e5ac9023ac18fc003ab0661f5596815116b45844"
+      url "https://github.com/Crazytieguy/precis/releases/download/v0.2.5/precis-aarch64-apple-darwin.tar.xz"
+      sha256 "1c24de83e00a036e3b97610f743d32ccfc98139e961b51d11819ad0b45ff3d0b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Crazytieguy/precis/releases/download/v0.2.4/precis-x86_64-apple-darwin.tar.xz"
-      sha256 "046244f6b4d1a241e2609b9a95867f1a585dd6743e8251c4583f1938b4fb9850"
+      url "https://github.com/Crazytieguy/precis/releases/download/v0.2.5/precis-x86_64-apple-darwin.tar.xz"
+      sha256 "924d29fa14bb8b6dbb0c9175e82917a9a98eabe384f29b0b07deef00bbc3e181"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/Crazytieguy/precis/releases/download/v0.2.4/precis-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "ac77129a5718959ffe1766659e5ef226fff94c086eb05481c93ea20ce648b1ae"
+      url "https://github.com/Crazytieguy/precis/releases/download/v0.2.5/precis-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "4074e23a3bdb0bf3c1f0904845ab9a0c0bfc381fe7f735936176b11e4a92fc34"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Crazytieguy/precis/releases/download/v0.2.4/precis-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "5b67b12ad92d9e5bfa1fdb016a03c1870d24a19501f20bdadc59d6f433fc3169"
+      url "https://github.com/Crazytieguy/precis/releases/download/v0.2.5/precis-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "14ad4370ca549835962c70ad0457dd76887f6d96e6d6bc1c4acc2174704644c4"
     end
   end
   license "MIT"
